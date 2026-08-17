@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+*.pyc
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+ENV/
+
+# Database (contains analyst data — do not commit)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables (NEVER commit real API keys)
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# OS
+desktop.ini
+ehthumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Exports (generated at runtime)
+exports/
+*.csv
+*.json
+!.env.example
+
+# Temporary
+tmp/
+temp/
